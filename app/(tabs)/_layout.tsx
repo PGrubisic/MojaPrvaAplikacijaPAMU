@@ -44,15 +44,16 @@ export default function TabLayout() {
           ),
         }}
       />
+
+      {/* PROMIJENJENO: Iz "two" u "explore" */}
       <Tabs.Screen
-        name="two"
+        name="explore"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <TabBarIcon name="search" color={color} />,
+          title: 'Hardware',
+          tabBarIcon: ({ color }) => <TabBarIcon name="microchip" color={color} />,
         }}
       />
 
-      {/* NOVO: Games tab (Vježba 6) */}
       <Tabs.Screen
         name="games"
         options={{
@@ -61,7 +62,6 @@ export default function TabLayout() {
         }}
       />
 
-      {/* Postojeći Auth tab */}
       <Tabs.Screen
         name="auth"
         options={{
